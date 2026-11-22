@@ -182,7 +182,7 @@ print('Internal container probe: Status', req.getcode())
 
 ## 4. Post-Drill Teardown & Forensic Cleanup
 
-To strictly honor host resource constraints (Half-VPS Guardrail) and avoid lingering zombie containers:
+To strictly honor host resource constraints (50% host resource ceiling) and avoid lingering zombie containers:
 
 ```bash
 cd /opt/cloud-devops-lab/staging-drill

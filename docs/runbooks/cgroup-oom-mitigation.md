@@ -76,7 +76,7 @@ free -m
 
 > [!IMPORTANT]
 > **Do not simply increase the container memory limit as your first response.**  
-> Blindly increasing memory caps masks memory leaks and risks violating the strict **Half-VPS Resource Guardrail**. Follow the mitigation hierarchy below:
+> Blindly increasing memory caps masks memory leaks and risks violating the host's **50% resource ceiling**. Follow the mitigation hierarchy below:
 
 ### Priority 1: Prevent Rapid Container Restart Thrashing
 If a container is stuck in an infinite OOM restart loop:

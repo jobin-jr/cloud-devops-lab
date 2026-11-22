@@ -958,7 +958,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                 <div id="tab-runbooks" class="tab-pane">
                     <div style="margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap: 8px;">
                         <span style="font-size: 0.85rem; color: var(--text-muted);">Production Troubleshooting & Root Cause Analysis Playbooks:</span>
-                        <span class="badge" style="color: var(--emerald); border-color: rgba(16, 185, 129, 0.3);">9.0/10 Verified</span>
+                        <span class="badge" style="color: var(--emerald); border-color: rgba(16, 185, 129, 0.3);">6 Runbooks Live</span>
                     </div>
                     
                     <div class="runbooks-grid">
@@ -1093,8 +1093,8 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                             <span class="specs-val">TLS 1.2 / 1.3 Strict</span>
                         </li>
                         <li class="specs-item">
-                            <span class="specs-key">Isolation Policy</span>
-                            <span class="specs-val">Strict Half-VPS Mandate</span>
+                            <span class="specs-key">Resource Quota</span>
+                            <span class="specs-val">Cgroup Capped (512 MB / 1 vCPU)</span>
                         </li>
                     </ul>
                 </div>
@@ -1104,7 +1104,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
         <!-- Footer -->
         <footer>
             <p>Designed, Engineered & Operated by <a href="https://github.com/jobin-jr">Jobin J R</a> • Hosted on Contabo EU VPS</p>
-            <p style="margin-top: 6px; opacity: 0.7;">Verified by AI 2 (Zoho Zia Agent / GPT 5.6 Sol) & Antigravity IDE</p>
+            <p style="margin-top: 6px; opacity: 0.7;">Docker Compose • Nginx • FastAPI • Redis 7 • Automated CI/CD</p>
         </footer>
     </div>
 
