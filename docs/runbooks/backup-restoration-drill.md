@@ -201,18 +201,20 @@ curl -I https://lab.euprac.xyz/health
 
 ---
 
-## 5. Official Drill Audit Record (Evidence Log)
+## 5. Drill Execution Record Template
 
-| Audit Field | Recorded Verification Data |
+Record the actual outputs from each isolated staging drill below before closing the maintenance ticket:
+
+| Audit Field | Verification Output to Record |
 | :--- | :--- |
-| **Drill Date / Timestamp** | `2026-10-19 12:45:10 UTC` |
-| **Drill Operator** | Jobin J R (Systems Administrator) |
-| **Target Archive** | `cloud_lab_backup_20261019_120000.tar.gz` (Archive Size: 1.4 MB) |
-| **SHA-256 Checksum** | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` (MATCHED) |
-| **Target RTO vs Measured RTO** | SLA: < 60s • **Actual Measured: 42.3s** (PASS) |
-| **Target RPO vs Measured RPO** | SLA: < 24h • **Actual Measured: 4h 45m** (PASS) |
-| **Production Disruption** | 0.00 seconds downtime (100% isolated staging test) |
-| **Final Drill Status** | ✅ **SUCCESSFUL - PASSED ALL CRITERIA** |
+| **Drill Date / Timestamp** | `<YYYY-MM-DD HH:MM:SS UTC>` |
+| **Drill Operator** | `<Operator Name>` |
+| **Target Archive** | `<cloud_lab_backup_YYYYMMDD_HHMMSS.tar.gz>` (`ls -lh` size) |
+| **SHA-256 Checksum** | `<sha256sum -c manifest output: OK>` |
+| **Target RTO vs Actual RTO** | SLA: `< 60s` • Recorded: `<elapsed seconds>` |
+| **Target RPO vs Actual RPO** | SLA: `< 24h` • Recorded: `<age of archive>` |
+| **Production Disruption** | `0.00s` (verified isolated staging compose project) |
+| **Final Drill Status** | `PASS / FAIL (attach curl /health output)` |
 
 ---
 

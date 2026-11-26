@@ -65,6 +65,6 @@ When the rolling 30-day error budget is **100% exhausted** (more than 43.2 minut
 
 In accordance with transparent engineering principles, the residual risks of this single-node deployment are formally documented:
 
-1. **Single Node Host Failure Domain:** The stack runs on an isolated Contabo KVM VPS (`167.86.110.106`). A physical datacenter power loss or host hypervisor crash represents an unavoidable Single Point of Failure (SPOF).
-2. **Disaster Recovery Mitigation:** To mitigate single-node loss, cold-start backup archives with cryptographic SHA-256 manifests are generated nightly (`scripts/backup.sh`), with an audited Recovery Time Objective (RTO) of **42.3 seconds** into clean environments (`docs/runbooks/backup-restoration-drill.md`).
+1. **Single Node Host Failure Domain:** The stack runs on an isolated EU Linux KVM VPS. A physical datacenter power loss or host hypervisor crash represents an unavoidable Single Point of Failure (SPOF).
+2. **Disaster Recovery Mitigation:** To mitigate single-node loss, cold-start backup archives with cryptographic SHA-256 manifests are generated nightly (`scripts/backup.sh`), targeting a Recovery Time Objective (RTO) of **< 60 seconds** into clean isolated staging environments (`docs/runbooks/backup-restoration-drill.md`).
 3. **High-Availability Roadmap:** Transitioning to 99.99% (Tier-4 HA) requires deploying a secondary active-passive replica in an independent geographic availability zone with Anycast DNS health check failover.
