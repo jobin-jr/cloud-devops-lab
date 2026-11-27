@@ -988,7 +988,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                         <a href="https://github.com/jobin-jr/cloud-devops-lab/blob/main/docs/runbooks/backup-restoration-drill.md" target="_blank" class="runbook-card">
                             <div class="rb-header">
                                 <span class="rb-tag rb-sre">SRE / DR</span>
-                                <span class="rb-code">RTO: 42.3s VERIFIED</span>
+                                <span class="rb-code">TARGET RTO &lt; 60s</span>
                             </div>
                             <div class="rb-title">Disaster Recovery Cold-Start Drill</div>
                             <div class="rb-desc">Real automated cold-start recovery drill into staging environment with SHA-256 cryptographic manifest verification.</div>

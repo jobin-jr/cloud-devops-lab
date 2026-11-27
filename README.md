@@ -80,7 +80,7 @@ graph TD
 4. **Automated Operations & Disaster Recovery:**
    * **Zero-Downtime Deployment:** [`scripts/deploy.sh`](scripts/deploy.sh) runs a pre-flight healthcheck loop and automatically rolls back if health probes fail.
    * **Automated Backup & Checksums:** [`scripts/backup.sh`](scripts/backup.sh) generates timestamped tarball archives, calculates SHA256 cryptographic hashes, and rotates archives older than 7 days.
-   * **Validated Recovery Drill:** Tested cold-start restoration into isolated staging completed in **42.3 seconds**.
+   * **Isolated Recovery Drill:** Documented cold-start restoration runbook into isolated staging (target RTO **< 60 seconds**) with SHA-256 verification and post-restore health probes.
 
 ---
 

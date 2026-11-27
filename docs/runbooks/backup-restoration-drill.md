@@ -5,7 +5,7 @@
 **Host Target:** Ubuntu 24.04 LTS (`/opt/cloud-devops-lab`)  
 **Staging Isolation Target:** `/opt/cloud-devops-lab/staging-drill/`  
 **Severity Level:** 🟢 Maintenance / Audit Drill (Zero Production Disruption)  
-**Target Recovery Time Objective (RTO):** < 60 Seconds (Measured Benchmark: 42s)  
+**Target Recovery Time Objective (RTO):** < 60 Seconds (Isolated Staging Target)  
 **Target Recovery Point Objective (RPO):** < 24 Hours (Nightly automated snapshot cycle)  
 
 ---
@@ -173,7 +173,7 @@ print('Internal container probe: Status', req.getcode())
 ```
 
 **Expected Pass Criteria:**
-- `ELAPSED_SECONDS`: < 60 seconds (Observed: ~42.3 seconds).
+- `ELAPSED_SECONDS`: < 60 seconds (record actual measured duration in Section 5).
 - `HTTP_CODE`: `200`.
 - API JSON response contains `"status": "healthy"`.
 - Redis service connects without errors.
