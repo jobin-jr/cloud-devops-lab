@@ -1062,8 +1062,8 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                         <a href="https://github.com/jobin-jr/cloud-devops-lab" target="_blank" class="btn-link" style="justify-content: center;">
                             Explore GitHub Repository & Code
                         </a>
-                        <a href="mailto:jobinxd04@gmail.com" class="btn-link" style="justify-content: center; opacity: 0.8;">
-                            Contact Engineer (jobinxd04@gmail.com)
+                        <a href="mailto:jobinjohnreena@gmail.com" class="btn-link" style="justify-content: center; opacity: 0.8;">
+                            Contact Engineer (jobinjohnreena@gmail.com)
                         </a>
                     </div>
                 </div>
