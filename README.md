@@ -11,7 +11,7 @@ A production-grade, containerized infrastructure stack engineered for high avail
 * **Cyber DevOps Mission Control:** `https://lab.euprac.xyz/dashboard` (Live real-time telemetry & API console)
 * **Dedicated JSON Telemetry:** `https://lab.euprac.xyz/api/v1/status`
 * **Healthcheck Probe:** `https://lab.euprac.xyz/health`
-* **Prometheus Metrics:** `https://lab.euprac.xyz/api/v1/metrics`
+* **JSON Metrics Probe:** `https://lab.euprac.xyz/api/v1/metrics`
 
 ---
 

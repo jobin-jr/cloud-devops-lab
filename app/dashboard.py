@@ -1043,7 +1043,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                         </div>
                     </div>
                     <div class="bio-text">
-                        18-year-old self-taught sysadmin and cloud infrastructure engineer. Built, deployed, and hardened this production containerized edge gateway on a remote European VPS.
+                        Self-taught Linux sysadmin and cloud infrastructure engineer. Built, deployed, and hardened this production containerized edge gateway on a remote European VPS.
                     </div>
                     <div class="tag-cloud">
                         <span class="skill-tag">Docker Compose</span>
