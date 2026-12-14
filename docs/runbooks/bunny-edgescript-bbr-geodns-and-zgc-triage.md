@@ -156,9 +156,10 @@ Container Cgroup Memory Limit: 12,288 MB (12.0 GB)
 └── Metaspace, Thread Stacks, jemalloc & OS Buffers: ~2,560 MB Margin (Zero OOM-Kill Risk)
 ```
 
-### Step 3: Post-Change Production Verification (`13+` Hours Live)
-- **Major ZGC Cycle Duration:** Dropped from **`3.60–3.79 s` down to `1.30–1.47 s`** (`~62%` shorter concurrent CPU window).
-- **Upstream Stability:** `0` HAProxy `TCPCHK` drops over `13+` continuous hours post-restart; `20.0 TPS` maintained under daytime peak (`25+` concurrent players).
+### Step 3: Post-Change Production Verification (`14+` Hours Live)
+- **Eliminated `High Usage` Minor GC Stalls:** `Minor Collection (High Usage)` events (which previously fired every `24–40 s` at `83%` heap occupancy) dropped to **`0` events** across `14+` continuous hours.
+- **Major ZGC Cycle Duration:** Dropped from **`3.60–3.79 s` down to `0.96–1.47 s` (off-peak/daytime) and `1.87–2.18 s` (evening peak load)** (`~43%–62%` shorter concurrent CPU window).
+- **Upstream Stability:** `0` HAProxy `TCPCHK` drops over `14+` continuous hours post-restart; `20.0 TPS` maintained under daytime and evening peak load.
 
 ---
 
@@ -172,7 +173,7 @@ Why 3: ZGC hit 83% heap occupancy (6.8 GB / 8.0 GB) every 24-40 seconds under a 
 Why 4: SoftMaxHeapSize=7G on -Xmx8G left insufficient young-generation breathing room inside a 3-vCPU container.
 Why 5: Initial heap sizing conservatively targeted an 8 GB ceiling despite the container having a 12,288 MB cgroup budget.
 
-Corrective Action: Pre-allocate -Xms8G -Xmx9G with -XX:SoftMaxHeapSize=8G and -XX:ConcGCThreads=1, cutting Major GC duration to 1.30-1.47s while keeping ~3 GB native off-heap margin.
+Corrective Action: Pre-allocate -Xms8G -Xmx9G with -XX:SoftMaxHeapSize=8G and -XX:ConcGCThreads=1, eliminating High Usage minor GC stalls (0 events) and cutting Major GC duration to 0.96-1.47s (normal) / 1.87-2.18s (evening peak) while keeping ~3 GB native off-heap margin.
 ```
 
 ---
