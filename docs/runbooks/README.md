@@ -15,6 +15,7 @@ This directory contains standardized, evidence-backed operational runbooks desig
 | **[`backup-restoration-drill.md`](backup-restoration-drill.md)** | Cold-start disaster recovery restoration drill into isolated staging with SHA256 cryptographic verification. | 🟢 Maintenance & Drill (Controlled Verification) | Target RTO: < 60 Seconds |
 | **[`redis-data-recovery.md`](redis-data-recovery.md)** | Cache corruption, append-only file (AOF) recovery, and cache warming procedures. | 🟡 Low/Medium Severity (Controlled Lab Drill) | RTO: < 10 Minutes |
 | **[`minecraft-server-incident-response.md`](minecraft-server-incident-response.md)** | Minecraft (Paper 1.20+) & Velocity proxy routing drops, JVM heap vs cgroup OOM, low TPS/MSPT profiling, and Pterodactyl triage. | 🎮 Game Hosting & Infrastructure | RTO: < 8 Minutes |
+| **[`bunny-edgescript-bbr-geodns-and-zgc-triage.md`](bunny-edgescript-bbr-geodns-and-zgc-triage.md)** | Closed-loop Bunny DNS + EdgeScript EDNS geo-steering via Linux TCP BBR (`ss -tin`) & 3-vCPU Java 25 ZGC latency spike triage at 20.0 TPS. | 🌐 Edge DNS & JVM Performance | RTO: < 5 Minutes |
 
 ---
 

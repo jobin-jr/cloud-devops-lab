@@ -63,6 +63,7 @@ jobs:
             "docs/runbooks/backup-restoration-drill.md"
             "docs/runbooks/redis-data-recovery.md"
             "docs/runbooks/minecraft-server-incident-response.md"
+            "docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md"
           )
           for runbook in "${REQUIRED_RUNBOOKS[@]}"; do
             if [ ! -f "$runbook" ]; then

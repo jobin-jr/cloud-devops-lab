@@ -958,7 +958,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                 <div id="tab-runbooks" class="tab-pane">
                     <div style="margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap: 8px;">
                         <span style="font-size: 0.85rem; color: var(--text-muted);">Production Troubleshooting & Root Cause Analysis Playbooks:</span>
-                        <span class="badge" style="color: var(--emerald); border-color: rgba(16, 185, 129, 0.3);">6 Runbooks Live</span>
+                        <span class="badge" style="color: var(--emerald); border-color: rgba(16, 185, 129, 0.3);">7 Runbooks Live</span>
                     </div>
                     
                     <div class="runbooks-grid">
@@ -1018,6 +1018,17 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                         </a>
 
                         <!-- Runbook 6 -->
+                        <a href="https://github.com/jobin-jr/cloud-devops-lab/blob/main/docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md" target="_blank" class="runbook-card">
+                            <div class="rb-header">
+                                <span class="rb-tag rb-net">EDGE DNS / JVM</span>
+                                <span class="rb-code">BUNNY + TCP BBR</span>
+                            </div>
+                            <div class="rb-title">Bunny EdgeScript GeoDNS & Java 25 ZGC Triage</div>
+                            <div class="rb-desc">Closed-loop EDNS Client Subnet steering via Linux ss -tin TCP BBR minrtt (153 unit tests) & 3-vCPU Generational ZGC ping-spike RCA.</div>
+                            <div class="rb-footer">Edge &amp; JVM RCA • View Markdown ↗</div>
+                        </a>
+
+                        <!-- Runbook 7 -->
                         <a href="https://github.com/jobin-jr/cloud-devops-lab/blob/main/docs/slo-and-error-budget.md" target="_blank" class="runbook-card">
                             <div class="rb-header">
                                 <span class="rb-tag rb-slo">SRE GOVERNANCE</span>
@@ -1057,7 +1068,7 @@ DASHBOARD_HTML = """<!DOCTYPE html>
                     </div>
                     <div class="card-actions">
                         <button class="btn-primary" onclick="switchTab('runbooks')" style="cursor: pointer; border: none; font-family: inherit; font-size: inherit;">
-                            ⚡ Inspect Incident Runbooks (6 Playbooks)
+                            ⚡ Inspect Incident Runbooks (7 Playbooks)
                         </button>
                         <a href="https://github.com/jobin-jr/cloud-devops-lab" target="_blank" class="btn-link" style="justify-content: center;">
                             Explore GitHub Repository & Code

@@ -26,6 +26,7 @@ Designed for frontline systems administration, technical support operations, and
 | **[`docs/runbooks/backup-restoration-drill.md`](docs/runbooks/backup-restoration-drill.md)** | Cold-start disaster recovery restoration drill into isolated staging with SHA256 cryptographic verification. | 🟢 Maintenance & Drill (Controlled Verification) | RTO Target: < 60s |
 | **[`docs/runbooks/redis-data-recovery.md`](docs/runbooks/redis-data-recovery.md)** | Cache corruption, Multi-Part AOF journal repair (`redis-check-aof --fix`), and cache warming procedures. | 🟡 Low/Medium Severity (Data Integrity) | RTO: < 10 Minutes |
 | **[`docs/runbooks/minecraft-server-incident-response.md`](docs/runbooks/minecraft-server-incident-response.md)** | Minecraft (Paper 1.20+) & Velocity proxy drops, JVM heap vs cgroup OOM, low TPS/MSPT profiling, and Pterodactyl triage. | 🎮 Game Hosting & Infrastructure | RTO: < 8 Minutes |
+| **[`docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md`](docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md)** | Bunny DNS + EdgeScript EDNS geo-steering via Linux kernel TCP BBR (`ss -tin`, 153 unit tests) & 3-vCPU Java 25 Generational ZGC ping-spike triage. | 🌐 Edge DNS & JVM Performance | RTO: < 5 Minutes |
 
 *Master Runbooks Index:* [`docs/runbooks/README.md`](docs/runbooks/README.md) • *Reliability & SLO Policy:* [`docs/slo-and-error-budget.md`](docs/slo-and-error-budget.md)
 
@@ -38,7 +39,7 @@ If you are evaluating this repository for a Technical Support, Linux SysAdmin, o
 1. **Test Live System Status:** Open [`https://lab.euprac.xyz/api/v1/status`](https://lab.euprac.xyz/api/v1/status) (returns live production telemetry JSON).
 2. **Inspect Interactive Dashboard:** Open [`https://lab.euprac.xyz/dashboard`](https://lab.euprac.xyz/dashboard) (real-time telemetry and API console).
 3. **Audit Incident Recovery Rigor:** Read [`docs/runbooks/backup-restoration-drill.md`](docs/runbooks/backup-restoration-drill.md) (cryptographic SHA-256 verification and isolated staging recovery procedure).
-4. **Audit Game Server Support Skills:** Read [`docs/runbooks/minecraft-server-incident-response.md`](docs/runbooks/minecraft-server-incident-response.md) (Velocity proxy drops, Aikar's JVM memory budget, and ticket de-escalation).
+4. **Audit Game Server & Edge DNS Skills:** Read [`docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md`](docs/runbooks/bunny-edgescript-bbr-geodns-and-zgc-triage.md) (closed-loop Bunny EdgeScript + Linux TCP BBR geo-steering and Java 25 ZGC latency triage) and [`docs/runbooks/minecraft-server-incident-response.md`](docs/runbooks/minecraft-server-incident-response.md).
 5. **Verify Automated CI:** Check the [GitHub Actions CI Status](https://github.com/jobin-jr/cloud-devops-lab/actions/workflows/ci.yml) (passing tests for Compose syntax, Python code, and runbook manifests).
 
 ---
